@@ -1,0 +1,4 @@
+Dépôt GitHub public : non publié à la date de livraison.
+Aucun lien n’est fourni afin de ne pas inventer une adresse.
+Cause : session GitHub non authentifiée et aucun accès Git distant disponible dans cet environnement.
+Le projet complet, dont lib/, assets/ et pubspec.yaml, est inclus dans TravelGo-projet-corrige.zip.
